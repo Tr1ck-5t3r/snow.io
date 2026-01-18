@@ -1,0 +1,6 @@
+[submodule "client"]
+	path = client
+	url = https://github.com/Tr1ck-5t3r/snow.io-client.git
+[submodule "server"]
+	path = server
+	url = https://github.com/Tr1ck-5t3r/snow.io-server
